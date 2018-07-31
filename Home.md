@@ -1,1 +1,1 @@
-Welcome to the forget-linux wiki!
+My notes in linux's study!
